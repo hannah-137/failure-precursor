@@ -1,0 +1,15 @@
+# Built and tested on Python 3.10.11
+#
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Direct imports only; pip resolves the rest. Versions are the ones this was
+# developed against -- loosen them if they fight your platform.
+
+mujoco==3.10.0        # physics, and the offscreen renderer behind the GIFs
+numpy==2.2.6
+torch==2.13.0         # RiskMLP and the training loop
+scipy==1.15.3         # PchipInterpolator -- the monotone label spline
+matplotlib==3.10.9    # risk_curves.png, label_check.png
+pillow==12.3.0        # GIF assembly in scripts/06_make_gif.py
